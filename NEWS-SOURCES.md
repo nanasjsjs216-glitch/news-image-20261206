@@ -26,7 +26,7 @@ Verification labels used on the image:
 - **Where:** STRAIT OF HORMUZ
 - **Sources:** Reuters · AP
 - **Verification:** CLAIM
-- **Summary on the image:** Guards say five tankers hit mines; a sixth attack off the UAE is reported in 48 hours. Unverified.
+- **Summary on the image:** Guards say five tankers ablaze; a sixth attack off the UAE is reported in 48 hours. Cause unclear. Unverified.
 - **Why it matters:** Hormuz carries a fifth of seaborne oil; traffic is already at 40% of normal.
 
 ### 3. Drone strikes Riyadh's landmark Faisaliah Tower
@@ -134,14 +134,14 @@ Verification labels used on the image:
 26. NZ Labour wins second recount — *Straits Times*
 27. Ecuador floods kill one, three missing — *Al Jazeera*
 28. Flash floods injure five in the Azores — *Al Jazeera*
-29. Market collapse kills three in East Java — *The Hindu*
+29. Market collapse kills two in East Java — *The Hindu*
 30. 45°C heat in South Australia; Tungkillo fire — *ABC*
 31. Sri Lanka arrests 120 in online-scam raid — *Straits Times*
 32. MH370 search resumes, families say — *Straits Times*
-33. MI6 chief: AI poses 'catastrophic' cyber risk — *ABC*
+33. US disables tanker in Gulf of Oman — *WSJ · US CENTCOM*
 34. Man arrested at Bondi tribute — *ABC*
 35. US audits H-1B and PERM visa programmes — *The Hindu*
-36. Nvidia Taiwan probe delays results filing — *Reuters*
+36. Pentagon retires 'friendly fire' term — *USA Today · US DoD*
 37. Tugboat strike blocks French ports — *AFP*
 38. Briton freed after 18 years in Dubai jail — *Guardian*
 
@@ -176,6 +176,8 @@ news; that date error is fixed in this revision.
 - Chelsea 3–0 Liverpool — Sat 5 Dec
 - Hegseth $1.5tn budget pitch — Sat 5 Dec
 - Mercosur summit declaration — Fri 4 Dec
+- Nvidia Taiwan probe / delayed 10-Q filing — first disclosed Fri 4 Dec
+- MI6 chief AI 'catastrophic' cyber risk speech at Doha Forum — Sat 5 Dec
 
 ## Carried over — stories that began earlier but were first confirmed on 6 December
 
@@ -190,6 +192,6 @@ discipline is deliberate, not accidental.
 
 Reuters, AP, AFP, Al Jazeera, BBC, The Guardian, The Hindu, Straits Times,
 SCMP, Politico, Jeune Afrique, Le Monde, NYT, WSJ, FIA / formula1.com,
-Premier League, IEC (Gambia), US CENTCOM, ABC News, NSW Police, Govt of Pakistan.
+Premier League, IEC (Gambia), US CENTCOM, ABC News, NSW Police, Govt of Pakistan, USA Today, US DoD.
 
 Total: **38 stories** (13 pictured + 25 listed), all dated 6 December 2026.
